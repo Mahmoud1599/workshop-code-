@@ -1,0 +1,29 @@
+form {
+  display: flex;
+  flex-direction: column;
+  background-color: gray;
+  width: 70%;
+  margin: 100px auto;
+  gap: 10px;
+  padding: 30px;
+}
+input,
+textarea,
+button {
+  padding: 15px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+input:focus,
+textarea:focus {
+  outline: 3px solid rgb(0, 187, 255);
+}
+button {
+  background-color: aqua;
+  transition: all 0.3s;
+}
+button:hover {
+  background-color: rgb(0, 187, 255);
+}
